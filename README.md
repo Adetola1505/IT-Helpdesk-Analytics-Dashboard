@@ -1,16 +1,84 @@
-# Power BI Dashboard Project
 
-## Overview
-This project is a Power BI dashboard analyzing ticket system data.
+# 📊 IT Help Desk Analytics Dashboard
 
-## Key Insights
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-742774?style=for-the-badge)
+![Data Analytics](https://img.shields.io/badge/Data%20Analytics-9370DB?style=for-the-badge)
+
+## 📌 Project Overview
+
+This project uses Microsoft Power BI to analyze IT service desk ticket data and evaluate operational performance.
+
+The dashboard transforms raw ticket data into meaningful visualizations that support IT service management, performance monitoring, and data-driven decision-making.
+
+## 🎯 Business Objectives
+
+- Evaluate IT help desk performance.
+- Analyze average ticket resolution times.
+- Identify trends in ticket volume.
+- Monitor ticket distribution by priority and status.
+- Support operational efficiency and resource allocation.
+
+## 🛠️ Tools and Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI | Dashboard development and visualization |
+| Microsoft Excel | Source dataset |
+| Power Query | Data cleaning and transformation |
+| Data Visualization | Performance monitoring and reporting |
+
+## 📊 Key Performance Indicators
+
 - Average ticket resolution time
-- Ticket distribution by priority and status
-- Trends in ticket volume
+- Ticket distribution by priority
+- Ticket distribution by status
+- Ticket volume trends
 
-## Tools Used
-- Power BI
-- Data visualization
-- Data cleaning (Power Query)
+## 🔍 Analytical Approach
 
-## Dashboard Preview- https://raw.githubusercontent.com/Adetola1505/powerbi-dashboard/main/First%20data%20SET.pdf
+1. Import the IT service dataset into Power BI.
+2. Clean and transform the data using Power Query.
+3. Identify relevant performance indicators.
+4. Develop visualizations to explore ticket patterns.
+5. Present operational metrics through a dashboard.
+
+## 📈 Dashboard Preview
+
+[View the Power BI Dashboard (PDF)](./First%20data%20SET.pdf)
+
+## 📁 Repository Contents
+
+| File | Description |
+|---|---|
+| IT_Service_Data.xlsx | Source dataset |
+| First data SET.pdf | Exported dashboard report |
+| README.md | Project documentation |
+
+## 💡 Business Applications
+
+This dashboard can support IT service teams in:
+
+- Monitoring service desk performance.
+- Identifying potential resolution bottlenecks.
+- Prioritizing support requests.
+- Improving resource allocation.
+- Making informed operational decisions.
+
+## 🚀 Future Improvements
+
+- Add service-level agreement (SLA) tracking.
+- Analyze technician-level performance.
+- Incorporate automated data refresh.
+- Develop additional performance indicators.
+
+## 👩🏽‍💻 Author
+
+**Maryam Adigun Hammed**
+
+Information Technology | Data Analytics | Business Intelligence
+
+Kennesaw State University | Class of 2027
+
+[GitHub Profile](https://github.com/Adetola1505)
