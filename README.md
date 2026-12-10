@@ -56,6 +56,35 @@ The dashboard transforms raw ticket data into meaningful visualizations that sup
 | First data SET.pdf | Exported dashboard report |
 | README.md | Project documentation |
 
+## 📈 Key Findings
+
+The analysis of 100 IT service tickets revealed the following:
+
+| Performance Metric | Result |
+|---|---:|
+| Total Tickets | 100 |
+| Closed Tickets | 52 |
+| Open Tickets | 48 |
+| Ticket Closure Rate | 52% |
+| Average Resolution Time | 7.80 |
+| High-Priority Tickets | 28% |
+| Medium-Priority Tickets | 36% |
+| Low-Priority Tickets | 36% |
+
+### Analytical Insights
+
+- 48% of tickets remain open, indicating a substantial unresolved workload.
+- High-priority tickets account for 28% of all service requests.
+- Medium- and low-priority tickets each represent 36% of total ticket volume.
+- The ticket closure rate is 52%, highlighting an opportunity to investigate service desk efficiency.
+
+## 💡 Business Recommendations
+
+- Investigate the causes of unresolved tickets.
+- Prioritize open high-priority service requests.
+- Monitor ticket resolution times against service-level targets.
+- Evaluate staffing and resource allocation based on ticket volume.
+- Introduce regular performance reporting to track improvements.
 ## 💡 Business Applications
 
 This dashboard can support IT service teams in:
