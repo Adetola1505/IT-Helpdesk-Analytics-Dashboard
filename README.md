@@ -131,20 +131,25 @@ The analysis of 100 IT service tickets revealed the following:
 | Medium-Priority Tickets | 36% |
 | Low-Priority Tickets | 36% |
 
-### Analytical Insights
+## 💡 Key Business Insights
 
-- 48% of tickets remain open, indicating a substantial unresolved workload.
-- High-priority tickets account for 28% of all service requests.
-- Medium- and low-priority tickets each represent 36% of total ticket volume.
-- The ticket closure rate is 52%, highlighting an opportunity to investigate service desk efficiency.
+- 52% of tickets have been successfully closed.
+- 48% of tickets remain open, indicating a 
+  significant unresolved ticket backlog.
+- 28% of all tickets are classified as high priority.
+- Ticket volume increased from February to March.
+- The average resolution time for closed tickets 
+  is 8.44.
 
-## 💡 Business Recommendations
+## 📋 Business Recommendations
 
-- Investigate the causes of unresolved tickets.
-- Prioritize open high-priority service requests.
-- Monitor ticket resolution times against service-level targets.
-- Evaluate staffing and resource allocation based on ticket volume.
-- Introduce regular performance reporting to track improvements.
+- Prioritize unresolved high-priority incidents.
+- Investigate the increase in monthly ticket volume.
+- Monitor resolution times across departments.
+- Review staffing and resource allocation to 
+  reduce the ticket backlog.
+- Establish service-level agreement (SLA) targets 
+  to improve service desk performance.
 ## 💡 Business Applications
 
 This dashboard can support IT service teams in:
