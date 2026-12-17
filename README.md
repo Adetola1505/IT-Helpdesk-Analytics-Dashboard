@@ -1,84 +1,67 @@
 
-# 📊 IT Help Desk Analytics Dashboard
+# 📊 IT Helpdesk Analytics Dashboard
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power%20Query-742774?style=for-the-badge)
-![Data Analytics](https://img.shields.io/badge/Data%20Analytics-9370DB?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
 
-## 📌 Project Overview
+## Project Overview
 
-This project uses Microsoft Power BI to analyze IT service desk ticket data and evaluate operational performance.
+An interactive IT service desk and incident management dashboard developed using Microsoft Power BI to analyze 100 support tickets, monitor operational performance, evaluate resolution efficiency, and identify opportunities for service improvement.
 
-The dashboard transforms raw ticket data into meaningful visualizations that support IT service management, performance monitoring, and data-driven decision-making.
-## 📊 Dashboard Preview
+## Dashboard Preview
 
-![IT Service Desk Dashboard](dashboard-preview.png.png)
+![IT Helpdesk Analytics Dashboard](dashboard-preview.png.png)
 
-## 🎯 Business Objectives
+## Business Objectives
 
-- Evaluate IT help desk performance.
-- Analyze average ticket resolution times.
-- Identify trends in ticket volume.
-- Monitor ticket distribution by priority and status.
-- Support operational efficiency and resource allocation.
+- Monitor IT support ticket volume and status.
+- Identify unresolved and high-priority incidents.
+- Evaluate ticket resolution efficiency.
+- Analyze departmental support needs.
+- Support data-driven IT operations decisions.
 
-## 🛠️ Tools and Technologies
+## Tools & Technologies
 
-| Tool | Purpose |
-|---|---|
-| Microsoft Power BI | Dashboard development and visualization |
-| Microsoft Excel | Source dataset |
-| Power Query | Data cleaning and transformation |
-| Data Visualization | Performance monitoring and reporting |
+- Microsoft Power BI Desktop
+- Microsoft Excel
+- Power Query
+- DAX (Data Analysis Expressions)
+- Conditional Formatting
+- Data Visualization
 
-## 📊 Key Performance Indicators
-
-- Average ticket resolution time
-- Ticket distribution by priority
-- Ticket distribution by status
-- Ticket volume trends
-
-## 🔍 Analytical Approach
-
-1. Import the IT service dataset into Power BI.
-2. Clean and transform the data using Power Query.
-3. Identify relevant performance indicators.
-4. Develop visualizations to explore ticket patterns.
-5. Present operational metrics through a dashboard.
-
-## 📈 Dashboard Preview
-
-[View the Power BI Dashboard (PDF)](./First%20data%20SET.pdf)
-
-
-## 📈 Key Performance Indicators (KPIs)
+## Key Performance Indicators
 
 | Metric | Result |
 |---|---:|
 | Total Tickets | 100 |
 | Closed Tickets | 52 |
 | Open Tickets | 48 |
-| Ticket Closure Rate | 52.00% |
+| Closure Rate | 52% |
 | Average Resolution Time (Closed Tickets) | 8.44 |
 | High-Priority Tickets | 28 |
 | Medium-Priority Tickets | 36 |
 | Low-Priority Tickets | 36 |
 
-These KPIs provide insight into service desk
-performance, ticket backlog, resolution efficiency,
-and incident prioritization.
+## Dashboard Features
 
-## 🧮 DAX Calculations
+- Five dynamic KPI cards
+- Monthly ticket volume analysis
+- Color-coded status and priority charts
+- Interactive department, priority, and status filters
+- Detailed ticket records with conditional formatting
+- Custom DAX measures that respect filter context
 
-Custom DAX measures were developed to calculate performance metrics and dynamically respond to dashboard filters.
+## DAX Calculations
 
 ### Total Tickets
+
 ```dax
 Total Tickets = DISTINCTCOUNT(Tickets[TICKETID])
 ```
 
 ### Closed Tickets
+
 ```dax
 Closed Tickets =
 COALESCE(
@@ -91,6 +74,7 @@ COALESCE(
 ```
 
 ### Open Tickets
+
 ```dax
 Open Tickets =
 COALESCE(
@@ -103,76 +87,73 @@ COALESCE(
 ```
 
 ### Closure Rate
+
 ```dax
-Closure Rate = DIVIDE([Closed Tickets], [Total Tickets], 0)
+Closure Rate =
+DIVIDE([Closed Tickets], [Total Tickets], 0)
 ```
 
-These measures demonstrate DAX proficiency, filter context management, conditional aggregation, and dynamic KPI reporting.
-## 📁 Repository Contents
+### Average Resolution Time
 
-| File | Description |
-|---|---|
-| IT_Service_Data.xlsx | Source dataset |
-| First data SET.pdf | Exported dashboard report |
-| README.md | Project documentation |
+```dax
+Average Resolution Time =
+CALCULATE(
+    AVERAGE(Tickets[RESTIME]),
+    KEEPFILTERS(Tickets[STATUS] = "Closed")
+)
+```
 
-## 📈 Key Findings
+## Key Business Insights
 
-The analysis of 100 IT service tickets revealed the following:
-
-| Performance Metric | Result |
-|---|---:|
-| Total Tickets | 100 |
-| Closed Tickets | 52 |
-| Open Tickets | 48 |
-| Ticket Closure Rate | 52% |
-| Average Resolution Time | 7.80 |
-| High-Priority Tickets | 28% |
-| Medium-Priority Tickets | 36% |
-| Low-Priority Tickets | 36% |
-
-## 💡 Key Business Insights
-
-- 52% of tickets have been successfully closed.
-- 48% of tickets remain open, indicating a 
-  significant unresolved ticket backlog.
-- 28% of all tickets are classified as high priority.
+- 52% of support tickets have been closed.
+- 48% of tickets remain unresolved.
+- High-priority incidents represent 28% of total tickets.
 - Ticket volume increased from February to March.
-- The average resolution time for closed tickets 
-  is 8.44.
+- The average resolution time for closed tickets is 8.44.
 
-## 📋 Business Recommendations
+## Business Recommendations
 
 - Prioritize unresolved high-priority incidents.
-- Investigate the increase in monthly ticket volume.
-- Monitor resolution times across departments.
-- Review staffing and resource allocation to 
-  reduce the ticket backlog.
-- Establish service-level agreement (SLA) targets 
-  to improve service desk performance.
-## 💡 Business Applications
+- Investigate increases in monthly ticket volume.
+- Monitor resolution performance across departments.
+- Evaluate staffing and resource allocation.
+- Establish service-level agreement (SLA) targets.
 
-This dashboard can support IT service teams in:
+## Project Files
 
-- Monitoring service desk performance.
-- Identifying potential resolution bottlenecks.
-- Prioritizing support requests.
-- Improving resource allocation.
-- Making informed operational decisions.
+The repository includes:
 
-## 🚀 Future Improvements
+- Interactive Power BI dashboard (.pbix)
+- Excel ticket dataset
+- Dashboard preview image
+- PDF project report
+- README documentation
 
-- Add service-level agreement (SLA) tracking.
-- Analyze technician-level performance.
-- Incorporate automated data refresh.
-- Develop additional performance indicators.
+## How to Use
 
-## 👩🏽‍💻 Author
+1. Download the Power BI dashboard file.
+2. Open the file using Microsoft Power BI Desktop.
+3. Explore the dashboard using the interactive filters.
+4. Review the KPIs, charts, and detailed ticket records.
 
-**Maryam Adigun Hammed**
+## Skills Demonstrated
+
+- Business Intelligence
+- Data Analysis
+- Data Transformation
+- DAX and Filter Context Management
+- KPI Development
+- Dashboard Design
+- IT Service Management Analytics
+- Business Reporting
+- Technical Documentation
+
+## Author
+
+**Maryam Adigun-Hammed**
 
 Information Technology | Data Analytics | Business Intelligence
 
-Kennesaw State University | Class of 2027
+Kennesaw State University
 
 [GitHub Profile](https://github.com/Adetola1505)
