@@ -11,6 +11,9 @@
 This project uses Microsoft Power BI to analyze IT service desk ticket data and evaluate operational performance.
 
 The dashboard transforms raw ticket data into meaningful visualizations that support IT service management, performance monitoring, and data-driven decision-making.
+## 📊 Dashboard Preview
+
+![IT Service Desk Dashboard](dashboard-preview.png.png)
 
 ## 🎯 Business Objectives
 
