@@ -51,6 +51,23 @@ The dashboard transforms raw ticket data into meaningful visualizations that sup
 
 [View the Power BI Dashboard (PDF)](./First%20data%20SET.pdf)
 
+
+## 📈 Key Performance Indicators (KPIs)
+
+| Metric | Result |
+|---|---:|
+| Total Tickets | 100 |
+| Closed Tickets | 52 |
+| Open Tickets | 48 |
+| Ticket Closure Rate | 52.00% |
+| Average Resolution Time (Closed Tickets) | 8.44 |
+| High-Priority Tickets | 28 |
+| Medium-Priority Tickets | 36 |
+| Low-Priority Tickets | 36 |
+
+These KPIs provide insight into service desk
+performance, ticket backlog, resolution efficiency,
+and incident prioritization.
 ## 📁 Repository Contents
 
 | File | Description |
