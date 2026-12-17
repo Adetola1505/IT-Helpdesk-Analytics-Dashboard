@@ -68,6 +68,46 @@ The dashboard transforms raw ticket data into meaningful visualizations that sup
 These KPIs provide insight into service desk
 performance, ticket backlog, resolution efficiency,
 and incident prioritization.
+
+## 🧮 DAX Calculations
+
+Custom DAX measures were developed to calculate performance metrics and dynamically respond to dashboard filters.
+
+### Total Tickets
+```dax
+Total Tickets = DISTINCTCOUNT(Tickets[TICKETID])
+```
+
+### Closed Tickets
+```dax
+Closed Tickets =
+COALESCE(
+    CALCULATE(
+        [Total Tickets],
+        KEEPFILTERS(Tickets[STATUS] = "Closed")
+    ),
+    0
+)
+```
+
+### Open Tickets
+```dax
+Open Tickets =
+COALESCE(
+    CALCULATE(
+        [Total Tickets],
+        KEEPFILTERS(Tickets[STATUS] = "Open")
+    ),
+    0
+)
+```
+
+### Closure Rate
+```dax
+Closure Rate = DIVIDE([Closed Tickets], [Total Tickets], 0)
+```
+
+These measures demonstrate DAX proficiency, filter context management, conditional aggregation, and dynamic KPI reporting.
 ## 📁 Repository Contents
 
 | File | Description |
